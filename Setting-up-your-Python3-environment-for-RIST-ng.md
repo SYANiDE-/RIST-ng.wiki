@@ -35,7 +35,7 @@ Upgrade PIP:<br>
 <br><br>
 
 With PIP upgraded, next comes installing necessary dependencies:<br>
-`pip install pyqt5 pyforms pysettings IPy opencv-python selenium tornado wxPython pypiwin32 cairocffi`
+`pip install pyqt5 pyforms pysettings IPy opencv-python selenium tornado wxPython pypiwin32`
 <br><br>
 
 Now that you have your Python 3 environment set up correctly, any installing or upgrading of RIST-ng is as simple as downloading the current codebase.
