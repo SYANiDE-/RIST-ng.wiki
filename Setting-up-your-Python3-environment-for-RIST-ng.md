@@ -53,3 +53,37 @@ Unzip the project, and double-click on RIST-ng.pyw  to start it.<br>
 ![](https://i.imgur.com/uyENfWK.png)
 
 ![](https://i.imgur.com/as20sHR.png)
+
+However we're still not done yet.    There are two browser frameworks that you need to worry about underneath the shiny UI.   "webbrowser" and "selenium". 
+
+"webbrowser" is used to make simple queries.   Usually these are GET requests where the URL can be built and spawned with no effort.
+
+"selenium" is used to do fully-automated browsing sessions.
+
+For whatever browser you choose to use for "browser", you'll also need to supply the full path to the executable.  This can be set in settings:
+Example:
+firefox_path:C:\Program Files\Mozilla Firefox\firefox.exe
+
+For selenium, it requires a "webdriver" on the execution path  (environment variable "%PATH%").   You can download the webdriver of your choice and just drop it in the c:\python36 folder or c:\python36\scripts.   Either way, a call to the selenium browser ends up being a call from selenium to the webdriver, which handles the requests outbound to your chosen selenium browser.
+
+
+## As examples:
+Get the Firefox "geckodriver" if you fancy Firefox for these requests:
+[https://github.com/mozilla/geckodriver/releases](https://github.com/mozilla/geckodriver/releases)
+
+Or get the Chrome "chromedriver" if you fancy Chrome.  Download it and it needs to be put somewhere on your path:
+[https://chromedriver.storage.googleapis.com/index.html?path=2.42/](https://chromedriver.storage.googleapis.com/index.html?path=2.42/)
+
+Opera:
+[https://github.com/operasoftware/operachromiumdriver/releases](https://github.com/operasoftware/operachromiumdriver/releases)
+
+Edge:
+[https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/](https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/)
+
+IE:
+Don't worry about command switches and advanced things it's talking about... I believe you can just download the driver and pop it somewhere into the execution path (defined by environment variable "%PATH%"):
+[https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver](https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver)
+
+Note that RIST-ng is technically a 32-bit application, regardless of your architecture (pretty sure).   You MAY need the 32-bit version of any webdriver;  unconfirmed, please let me know if this is the case.
+
+For webdriver for any of the other browsers, you're on your own.
