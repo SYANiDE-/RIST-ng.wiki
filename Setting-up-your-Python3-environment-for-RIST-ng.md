@@ -26,7 +26,7 @@ Open a command prompt and type the following:
 `python --version`
 
 Output should read that the version is 3.6.
-Upgrade PIP:
+Upgrade PIP:<br>
 `python -m pip install --upgrade pip`
 
 With PIP upgraded, next comes installing necessary dependencies:
