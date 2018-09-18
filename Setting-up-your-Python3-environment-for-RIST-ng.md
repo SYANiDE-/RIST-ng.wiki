@@ -15,6 +15,7 @@ A little bit of setup.
 <br><br>
 ## Installation
 [Download Python3 Installer](https://www.python.org/ftp/python/3.6.4/python-3.6.4-webinstall.exe)
+[https://www.python.org/ftp/python/3.6.4/python-3.6.4-webinstall.exe](https://www.python.org/ftp/python/3.6.4/python-3.6.4-webinstall.exe)
 <br>
 ![](https://i.imgur.com/r1doH7p.png)
 
