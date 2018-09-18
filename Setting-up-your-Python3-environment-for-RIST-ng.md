@@ -1,9 +1,8 @@
 ### Welcome to the RIST-ng wiki!
-***
-<br><br>
-
+<br>
 https://github.com/SYANiDE-/RIST-ng/wiki
 <br><br>
+***
 
 ## For Windows:
 You’ll need to install python3
@@ -12,23 +11,22 @@ You’ll need to install a few dependencies using PIP
 A little bit of setup.
 
 <br><br>
-
+## Installation
 [Download Python3 Installer](https://www.python.org/ftp/python/3.6.4/python-3.6.4-webinstall.exe)
-
+<br>
 ![](https://i.imgur.com/r1doH7p.png)
 
 On **“Optional Features”** page, just click next.
 
 ![](https://i.imgur.com/Illl2G7.png)
 
-
-## Installation
 PIP needs to be updated to current version; that’s 18.0 at time of this writing.
 Open a command prompt and type the following:<br>
 `python --version`
 <br><br>
 
 Output should read that the version is 3.6.
+
 Upgrade PIP:<br>
 `python -m pip install --upgrade pip`
 <br><br>
