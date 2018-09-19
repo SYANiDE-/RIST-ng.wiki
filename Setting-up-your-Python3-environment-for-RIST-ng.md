@@ -67,10 +67,10 @@ However we're still not done yet.    There are two browser frameworks that you n
 
 "selenium" is used to do fully-automated browsing sessions.
 
-For whatever browser you choose to use for "browser", you'll also need to supply the full path to the executable.  This can be set in settings:
-Example:
-browser:1
-firefox_path:C:\Program Files\Mozilla Firefox\firefox.exe
+For whatever browser you choose to use for "browser", you'll also need to supply the full path to the executable.  This can be set in settings:<br>
+Example:<br>
+browser:1<br>
+firefox_path:C:\Program Files\Mozilla Firefox\firefox.exe<br>
 
 For selenium, it requires a "webdriver" on the execution path  (environment variable "%PATH%").   You can download the webdriver of your choice and just drop it in the c:\python36 folder or c:\python36\scripts as these should now both be on the path.   Either way, a call to the selenium browser ends up being a call from selenium to the webdriver, which handles the requests outbound to your chosen selenium browser.
 
