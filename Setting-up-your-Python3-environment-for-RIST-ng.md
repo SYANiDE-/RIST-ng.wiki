@@ -123,4 +123,6 @@ You need "Visual C++ 2015 Build Tools (v14)".   Unfortunately, this is a depreca
 
 There will likely be more unforeseen issues.  Remember to contact me about bugs or issues so I can get them tempered, and also of course so I can WIKI them!
 
-
+# Debug output shows "QtWebKit lib not installed or not workign properly"
+# Also "ModuleNotFoundError: No Module named "PyQt5.QtWebEngineWidgets":
+PyQT5's WebEngine widget is UNIMPLEMENTED on Windows platform due to 'Nix-specific dependencies.   This can be ignored and doesn't signify anything that will affect RIST-ng normal operation.
