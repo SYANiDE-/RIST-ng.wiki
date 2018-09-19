@@ -28,7 +28,12 @@ Open a command prompt and type the following:<br>
 `python --version`
 <br><br>
 
-Output should read that the version is 3.6.
+Output should read that the version is 3.6... or at least "3" in major version is what is most important.
+
+If this is not the case, all is not lost.  You'll just need to manually set system environment variables.  Take a quick detour here for how to do that, then come back here to this point:
+![https://github.com/SYANiDE-/RIST-ng/wiki/How-to-set-SYSTEM-environment-variables](https://github.com/SYANiDE-/RIST-ng/wiki/How-to-set-SYSTEM-environment-variables)
+
+# With "python --version" confirmed working:
 
 Upgrade PIP:<br>
 `python -m pip install --upgrade pip`
@@ -101,9 +106,19 @@ The console version is provided for debug purposes;  something doesn't seem like
 The GUI version doesn't open a console window, and the STDOUT and STDERR fall of into the ether.
 
 # It's unfortunately kind of easy to mess up the settings.  
-You can delete the settings and options files if you want, and they'll be automatically re-generated dynamically at next runtime.  With default values of course.
+You can delete the settings and options files if you want, and they'll be automatically re-generated dynamically at next runtime.  With default values of course.  This will need to be done any time the Settings are saved with invalidity.   The Settings window opens, tries to refresh RIST runtime object with pickled object that was saved using "Save" button.  Same thing on program start. 
 
 # Complaints about MSVCSS-anything:
-You need "Visual Studio 2015 Build Tools (v14)".   Unfortunately, this is a deprecated apparatus;   Superseded by the "MS Visual C++ 2017 Build Tools".   Download the installer and select "Build tools", then in the righthand pane, additionally select the "Visual Studio 2015 Build Tools (v14)", as well as the "Win8 SDK".
+You need "Visual Studio 2015 Build Tools (v14)".   Unfortunately, this is a deprecated apparatus;   Superseded by the "MS Visual C++ 2017 Build Tools".   Download the "MS Visual C++ 2017 Build Tools" installer and checkmark the "Build Tools" box, then in the right-hand pane, additionally select the "Visual Studio 2015 Build Tools (v14)", as well as the "Win8 SDK" at a minimum and  and the Win10 SDK if available/relevant to your OS version.
 
 There will likely be more unforeseen issues.  Remember to contact me about bugs or issues so I can get them tempered, and also of course so I can WIKI them!
+
+
+How to set up:
+Two browsing engines.   Here's an example how to set up for this.
+
+Upper pane, set "i_multirbl:1".   This will map the IP-relative query against MultiRBL to button "Min".
+
+Lower pane, set "browser:1" (firefox) and "firefox_path:[executable full path]".   You can right-click on "Firefox" shortcut or executable and vie properties, one of the textboxes gives you the full path to the executable.  That's what you want there in "firefox_path".   This browsing engine handles simple queries, such as GET parameterized queries  (URL is a concatenation of baseURL and IoC)
+
+Lower pane, set "selenium:0" (chrome) and download the chromedriver as outlined above.  Extract the executable to C:\Python\Scripts.   Fully-automated queries will be handled by this engine.
