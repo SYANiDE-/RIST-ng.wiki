@@ -30,9 +30,9 @@ Open a command prompt and type the following:<br>
 
 Output should read that the version is 3.6... or at least "3" in major version is what is most important.
 
-If this is not the case, all is not lost.  You'll just need to manually set system environment variables.  Take a quick detour here for how to do that, then come back here to this point:
-![https://github.com/SYANiDE-/RIST-ng/wiki/How-to-set-SYSTEM-environment-variables](https://github.com/SYANiDE-/RIST-ng/wiki/How-to-set-SYSTEM-environment-variables)
-
+**If this is not the case**, all is not lost.  You'll just need to manually set system environment variables to proceed further.  Take a quick detour here for how to do that, then come back here to this point:<br>
+[https://github.com/SYANiDE-/RIST-ng/wiki/How-to-set-SYSTEM-environment-variables](https://github.com/SYANiDE-/RIST-ng/wiki/How-to-set-SYSTEM-environment-variables)
+<br>
 # With "python --version" confirmed working:
 
 Upgrade PIP:<br>
@@ -53,7 +53,9 @@ Download the project:<br>
 ![](https://i.imgur.com/ni8BI4o.png)
 <br><br>
 
-Unzip the project, and double-click on RIST-ng.GUI.pyw  to start it in GUI-only mode, or if that's not working you can start the CONSOLE version and see debug output in the terminal.<br>
+Unzip the project, and double-click on RIST-ng.GUI.pyw  to start it in GUI-only mode, or if that's not working you can start the CONSOLE version and see debug output in the terminal for further clues.<br>
+
+We're mostly worried here about the program starting and verifying dependencies are met.  Setting it up is a different story later in this document.  If it at least starts, that's a good sign.  If not, you'll need to look at debug output for clues what is wrong.
 
 ![](https://i.imgur.com/uyENfWK.png)
 
