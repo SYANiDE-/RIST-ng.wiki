@@ -87,3 +87,23 @@ Don't worry about command switches and advanced things it's talking about... I b
 Note that RIST-ng is technically a 32-bit application, regardless of your architecture (pretty sure).   You MAY need the 32-bit version of any webdriver;  unconfirmed, please let me know if this is the case.
 
 For webdriver for any of the other browsers, you're on your own.
+
+
+
+### Additional Notes:
+
+# There are two main program scripts:
+1. RIST-ng.CONSOLE.py
+2. RIST-ng.GUI.pyw
+
+The console version is provided for debug purposes;  something doesn't seem like it's working right?  Maybe you want to see STDOUT and STDERR?  Well then the console version is the version for you!
+
+The GUI version doesn't open a console window, and the STDOUT and STDERR fall of into the ether.
+
+# It's unfortunately kind of easy to mess up the settings.  
+You can delete the settings and options files if you want, and they'll be automatically re-generated dynamically at next runtime.  With default values of course.
+
+# Complaints about MSVCSS-anything:
+You need "Visual Studio 2015 Build Tools (v14)".   Unfortunately, this is a deprecated apparatus;   Superseded by the "MS Visual C++ 2017 Build Tools".   Download the installer and select "Build tools", then in the righthand pane, additionally select the "Visual Studio 2015 Build Tools (v14)", as well as the "Win8 SDK".
+
+There will likely be more unforeseen issues.  Remember to contact me about bugs or issues so I can get them tempered, and also of course so I can WIKI them!
