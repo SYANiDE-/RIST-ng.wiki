@@ -53,7 +53,7 @@ Download the project:<br>
 ![](https://i.imgur.com/ni8BI4o.png)
 <br><br>
 
-Unzip the project, and double-click on RIST-ng.pyw  to start it.<br>
+Unzip the project, and double-click on RIST-ng.GUI.pyw  to start it in GUI-only mode, or if that's not working you can start the CONSOLE version and see debug output in the terminal.<br>
 
 ![](https://i.imgur.com/uyENfWK.png)
 
@@ -67,9 +67,10 @@ However we're still not done yet.    There are two browser frameworks that you n
 
 For whatever browser you choose to use for "browser", you'll also need to supply the full path to the executable.  This can be set in settings:
 Example:
+browser:1
 firefox_path:C:\Program Files\Mozilla Firefox\firefox.exe
 
-For selenium, it requires a "webdriver" on the execution path  (environment variable "%PATH%").   You can download the webdriver of your choice and just drop it in the c:\python36 folder or c:\python36\scripts.   Either way, a call to the selenium browser ends up being a call from selenium to the webdriver, which handles the requests outbound to your chosen selenium browser.
+For selenium, it requires a "webdriver" on the execution path  (environment variable "%PATH%").   You can download the webdriver of your choice and just drop it in the c:\python36 folder or c:\python36\scripts as these should now both be on the path.   Either way, a call to the selenium browser ends up being a call from selenium to the webdriver, which handles the requests outbound to your chosen selenium browser.
 
 
 ## As examples:
@@ -116,7 +117,7 @@ The GUI version doesn't open a console window, and the STDOUT and STDERR fall of
 You can delete the settings and options files if you want, and they'll be automatically re-generated dynamically at next runtime.  With default values of course.  This will need to be done any time the Settings are saved with invalidity.   The Settings window opens, tries to refresh RIST runtime object with pickled object that was saved using "Save" button.  Same thing on program start. 
 
 # Complaints about MSVCSS-anything:
-You need "Visual Studio 2015 Build Tools (v14)".   Unfortunately, this is a deprecated apparatus;   Superseded by the "MS Visual C++ 2017 Build Tools".   Download the "MS Visual C++ 2017 Build Tools" installer and checkmark the "Build Tools" box, then in the right-hand pane, additionally select the "Visual Studio 2015 Build Tools (v14)", as well as the "Win8 SDK" at a minimum and  and the Win10 SDK if available/relevant to your OS version.
+You need "Visual C++ 2015 Build Tools (v14)".   Unfortunately, this is a deprecated apparatus;   Superseded by the "MS Visual C++ 2017 Build Tools".   Download the  [MS Visual C++ 2017 Build Tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=15#) and checkmark the "Build Tools" box, then in the right-hand pane, additionally select the "Visual C++ 2015 Build Tools (v14)", as well as the "Win8 SDK" at a minimum and  and the Win10 SDK if available/relevant to your OS version.
 
 There will likely be more unforeseen issues.  Remember to contact me about bugs or issues so I can get them tempered, and also of course so I can WIKI them!
 
