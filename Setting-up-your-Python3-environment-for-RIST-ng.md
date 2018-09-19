@@ -93,7 +93,14 @@ Note that RIST-ng is technically a 32-bit application, regardless of your archit
 
 For webdriver for any of the other browsers, you're on your own.
 
+### How to set up:
+Two browsing engines.   Here's an example how to set up for this.
 
+Upper pane, set "i_multirbl:1".   This will map the IP-relative query against MultiRBL to button "Min".
+
+Lower pane, set "browser:1" (firefox) and "firefox_path:[executable full path]".   You can right-click on "Firefox" shortcut or executable and vie properties, one of the textboxes gives you the full path to the executable.  That's what you want there in "firefox_path".   This browsing engine handles simple queries, such as GET parameterized queries  (URL is a concatenation of baseURL and IoC)
+
+Lower pane, set "selenium:0" (chrome) and download the chromedriver as outlined above.  Extract the executable to C:\Python\Scripts.   Fully-automated queries will be handled by this engine.
 
 ### Additional Notes:
 
@@ -114,11 +121,3 @@ You need "Visual Studio 2015 Build Tools (v14)".   Unfortunately, this is a depr
 There will likely be more unforeseen issues.  Remember to contact me about bugs or issues so I can get them tempered, and also of course so I can WIKI them!
 
 
-How to set up:
-Two browsing engines.   Here's an example how to set up for this.
-
-Upper pane, set "i_multirbl:1".   This will map the IP-relative query against MultiRBL to button "Min".
-
-Lower pane, set "browser:1" (firefox) and "firefox_path:[executable full path]".   You can right-click on "Firefox" shortcut or executable and vie properties, one of the textboxes gives you the full path to the executable.  That's what you want there in "firefox_path".   This browsing engine handles simple queries, such as GET parameterized queries  (URL is a concatenation of baseURL and IoC)
-
-Lower pane, set "selenium:0" (chrome) and download the chromedriver as outlined above.  Extract the executable to C:\Python\Scripts.   Fully-automated queries will be handled by this engine.
